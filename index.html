@@ -1,1 +1,62 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ Fashion Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f8f1f2;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+        }
+        h1 { color: #8b1e3f; }
+        .offer {
+            font-size: 30px;
+            color: #d4145a;
+            font-weight: bold;
+        }
+        video {
+            width: 100%;
+            border-radius: 12px;
+        }
+        button {
+            background: #8b1e3f;
+            color: white;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>XYZ Fashion Store</h1>
+        <h2>Welcome, Priya!</h2>
+        <p>We have a special offer just for you.</p>
+        <div class="offer">60% OFF</div>
+
+        <video controls playsinline>
+            <source src="campaign.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <p>Enjoy shopping!</p>
+
+        <button onclick="alert('Thank you! Your offer is ready.')">
+            Shop Now
+        </button>
+    </div>
+</body>
+</html>
+
